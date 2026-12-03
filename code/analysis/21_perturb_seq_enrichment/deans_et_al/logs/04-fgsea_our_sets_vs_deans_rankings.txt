@@ -1,0 +1,152 @@
+Our DEG cutoff: fdr < 0.1
+New names:
+* `` -> `...1`
+# A tibble: 13 x 3
+   ranking          down    up
+   <chr>           <int> <int>
+ 1 Domain-adjusted    99    73
+ 2 NeuN               72    18
+ 3 Neuropil          266    86
+ 4 PRS               240   114
+ 5 SpD01-WMtz         10    20
+ 6 SpD04-WM          250   644
+ 7 SpD05-L5            1     0
+ 8 SpD06-L2/3          2     0
+ 9 SpD07-L1/M         15     2
+10 Vasc                9    10
+11 SpD02-L3/4          0     0
+12 SpD03-L6            0     0
+13 PNN                 0     0
+ =>-----------------------------    2% |  ETA:  1m
+ ========>----------------------   27% |  ETA: 12s
+ ========>----------------------   28% |  ETA: 19s
+ =========>---------------------   29% |  ETA: 27s
+ =========>---------------------   29% |  ETA: 33s
+ =========>---------------------   30% |  ETA: 40s
+ =========>---------------------   30% |  ETA: 46s
+ =========>---------------------   31% |  ETA:  1m
+ ===========>-------------------   35% |  ETA: 46s
+ ===========>-------------------   37% |  ETA: 49s
+ ===========>-------------------   38% |  ETA:  1m
+ ===========>-------------------   38% |  ETA:  1m
+ ==============>----------------   47% |  ETA: 42s
+ ===============>---------------   49% |  ETA: 42s
+ ===============>---------------   50% |  ETA: 44s
+ ================>--------------   53% |  ETA: 41s
+ =======================>-------   76% |  ETA: 15s
+ ========================>------   79% |  ETA: 14s
+ ========================>------   82% |  ETA: 12s
+ ==========================>----   86% |  ETA: 10s
+ ==========================>----   88% |  ETA:  9s
+ =============================>-   96% |  ETA:  2s
+ ==============================>   99% |  ETA:  0s
+There were 50 or more warnings (use warnings() to see the first 50)
+fgsea elapsed: 1.132039 mins
+# A tibble: 38 x 10
+   version    dir   family   ranking n_set n_tests n_pval_na n_fdr05 n_fdr05_neg
+   <chr>      <chr> <chr>    <chr>   <int>   <int>     <int>   <int>       <int>
+ 1 signed     all   domain_~ Domain~   172      26         0       0           0
+ 2 signed     all   per_dom~ SpD01-~    30      26         0       0           0
+ 3 signed     all   per_dom~ SpD04-~   894      26         0       3           0
+ 4 signed     all   per_dom~ SpD05-~     1       0         0       0           0
+ 5 signed     all   per_dom~ SpD06-~     2       0         0       0           0
+ 6 signed     all   per_dom~ SpD07-~    17       0         0       0           0
+ 7 signed     all   prs      PRS       354      26         0       6           1
+ 8 signed     all   spg      NeuN       90      26         0       2           0
+ 9 signed     all   spg      Neurop~   352      26         0      11           1
+10 signed     all   spg      Vasc       19      16         0       0           0
+11 signed     down  domain_~ Domain~    99      26         0       0           0
+12 signed     down  per_dom~ SpD01-~    10       0         0       0           0
+13 signed     down  per_dom~ SpD04-~   250      26         0       0           0
+14 signed     down  per_dom~ SpD05-~     1       0         0       0           0
+15 signed     down  per_dom~ SpD06-~     2       0         0       0           0
+16 signed     down  per_dom~ SpD07-~    15       0         0       0           0
+17 signed     down  prs      PRS       240      26         0       8           1
+18 signed     down  spg      NeuN       72      26         0       1           0
+19 signed     down  spg      Neurop~   266      26         0      15           2
+20 signed     down  spg      Vasc        9       0         0       0           0
+21 signed     up    domain_~ Domain~    73      26         0       0           0
+22 signed     up    per_dom~ SpD01-~    20      26         0       0           0
+23 signed     up    per_dom~ SpD04-~   644      26         0       4           0
+24 signed     up    per_dom~ SpD07-~     2       0         0       0           0
+25 signed     up    prs      PRS       114      26         0       5           0
+26 signed     up    spg      NeuN       18      21         0       0           0
+27 signed     up    spg      Neurop~    86      26         0       0           0
+28 signed     up    spg      Vasc       10       0         0       0           0
+29 undirected all   domain_~ Domain~   172      26         0       0           0
+30 undirected all   per_dom~ SpD01-~    30      26         0       0           0
+31 undirected all   per_dom~ SpD04-~   894      26         0       0           0
+32 undirected all   per_dom~ SpD05-~     1       0         0       0           0
+33 undirected all   per_dom~ SpD06-~     2       0         0       0           0
+34 undirected all   per_dom~ SpD07-~    17       0         0       0           0
+35 undirected all   prs      PRS       354      26         0       5           0
+36 undirected all   spg      NeuN       90      26         0       5           0
+37 undirected all   spg      Neurop~   352      26         0      11           0
+38 undirected all   spg      Vasc       19      16         0       0           0
+# i 1 more variable: n_fdr05_pos <int>
+- Session info ---------------------------------------------------------------
+ setting  value
+ version  R version 4.4.2 (2024-10-31)
+ os       macOS Sonoma 14.6.1
+ system   aarch64, darwin20
+ ui       X11
+ language (EN)
+ collate  C
+ ctype    C
+ tz       America/Denver
+ date     2026-12-02
+ pandoc   3.1.12.1 @ /opt/homebrew/bin/pandoc
+
+- Packages -------------------------------------------------------------------
+ package      * version date (UTC) lib source
+ BiocParallel * 1.40.0  2024-11-23 [1] Bioconductor 3.20 (R 4.4.2)
+ bit            4.5.0.1 2024-12-03 [1] CRAN (R 4.4.1)
+ bit64          4.6.0-1 2025-01-16 [1] CRAN (R 4.4.1)
+ cli            3.6.3   2024-06-21 [1] CRAN (R 4.4.0)
+ codetools      0.2-20  2024-03-31 [1] CRAN (R 4.4.2)
+ colorspace     2.1-1   2024-07-26 [1] CRAN (R 4.4.0)
+ cowplot        1.1.3   2024-01-22 [1] CRAN (R 4.4.0)
+ crayon         1.5.3   2024-06-20 [1] CRAN (R 4.4.0)
+ data.table     1.16.4  2024-12-06 [1] CRAN (R 4.4.1)
+ dplyr        * 1.1.4   2023-11-17 [1] CRAN (R 4.4.0)
+ fastmatch      1.1-6   2024-12-23 [1] CRAN (R 4.4.1)
+ fgsea        * 1.32.2  2024-12-19 [1] Bioconductor 3.20 (R 4.4.1)
+ forcats      * 1.0.0   2023-01-29 [1] CRAN (R 4.4.0)
+ generics       0.1.3   2022-07-05 [1] CRAN (R 4.4.0)
+ ggplot2      * 3.5.1   2024-04-23 [1] CRAN (R 4.4.0)
+ glue           1.8.0   2024-09-30 [1] CRAN (R 4.4.1)
+ gtable         0.3.6   2024-10-25 [1] CRAN (R 4.4.1)
+ here         * 1.0.1   2020-12-13 [1] CRAN (R 4.4.0)
+ hms            1.1.3   2023-03-21 [1] CRAN (R 4.4.0)
+ lattice        0.22-6  2024-03-20 [1] CRAN (R 4.4.2)
+ lifecycle      1.0.4   2023-11-07 [1] CRAN (R 4.4.0)
+ lubridate    * 1.9.4   2024-12-08 [1] CRAN (R 4.4.1)
+ magrittr       2.0.3   2022-03-30 [1] CRAN (R 4.4.0)
+ Matrix         1.7-1   2024-10-18 [1] CRAN (R 4.4.2)
+ munsell        0.5.1   2024-04-01 [1] CRAN (R 4.4.0)
+ pillar         1.10.1  2025-01-07 [1] CRAN (R 4.4.1)
+ pkgconfig      2.0.3   2019-09-22 [1] CRAN (R 4.4.0)
+ purrr        * 1.0.2   2023-08-10 [1] CRAN (R 4.4.0)
+ R6             2.5.1   2021-08-19 [1] CRAN (R 4.4.0)
+ Rcpp           1.0.14  2025-01-12 [1] CRAN (R 4.4.1)
+ readr        * 2.1.5   2024-01-10 [1] CRAN (R 4.4.0)
+ rlang          1.1.5   2025-01-17 [1] CRAN (R 4.4.1)
+ rprojroot      2.0.4   2023-11-05 [1] CRAN (R 4.4.0)
+ scales         1.3.0   2023-11-28 [1] CRAN (R 4.4.0)
+ sessioninfo  * 1.2.2   2021-12-06 [1] CRAN (R 4.4.0)
+ stringi        1.8.4   2024-05-06 [1] CRAN (R 4.4.0)
+ stringr      * 1.5.1   2023-11-14 [1] CRAN (R 4.4.0)
+ tibble       * 3.2.1   2023-03-20 [1] CRAN (R 4.4.0)
+ tidyr        * 1.3.1   2024-01-24 [1] CRAN (R 4.4.0)
+ tidyselect     1.2.1   2024-03-11 [1] CRAN (R 4.4.0)
+ tidyverse    * 2.0.0   2023-02-22 [1] CRAN (R 4.4.0)
+ timechange     0.3.0   2024-01-18 [1] CRAN (R 4.4.0)
+ tzdb           0.4.0   2023-05-12 [1] CRAN (R 4.4.0)
+ utf8           1.2.4   2023-10-22 [1] CRAN (R 4.4.0)
+ vctrs          0.6.5   2023-12-01 [1] CRAN (R 4.4.0)
+ vroom          1.6.5   2023-12-05 [1] CRAN (R 4.4.0)
+ withr          3.0.2   2024-10-28 [1] CRAN (R 4.4.1)
+
+ [1] /Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library
+
+------------------------------------------------------------------------------
